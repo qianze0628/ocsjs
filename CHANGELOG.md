@@ -9,6 +9,12 @@
 
 
 
+## [4.14.5](https://github.com/ocsjs/ocsjs/compare/4.14.4...4.14.5) (2026-06-27)
+
+
+* **script:** 新增超星开关：自动切换未完成章节，并与复习模式区分开来 ([213c32e](https://github.com/ocsjs/ocsjs/commit/213c32e9c5efd3138dcb1d3330ae3d601922f904))
+* 添加PR新流程逻辑：separate-pull-requests ([a02c0d1](https://github.com/ocsjs/ocsjs/commit/a02c0d1de823ad0cd9afb659dd17873ec15ef934))
+
 ## [4.14.4](https://github.com/ocsjs/ocsjs/compare/4.14.3...4.14.4) (2026-06-25)
 
 
